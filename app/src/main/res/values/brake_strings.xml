@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="accessibility_description">스토어 결제 화면이 열릴 때 소비 경고를 표시합니다. 화면의 글자나 입력 내용은 읽지 않습니다.</string>
+    <string name="accessibility_description">소비 경고</string>
 </resources>
