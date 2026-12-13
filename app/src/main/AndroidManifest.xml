@@ -16,10 +16,12 @@
         </intent>
     </queries>
 
-    <application
-        android:allowBackup="false"
-        android:label="소비 브레이크"
-        android:theme="@style/Theme.App">
+   <application
+    android:allowBackup="false"
+    android:label="소비 경고"
+    android:icon="@mipmap/ic_launcher"
+    android:roundIcon="@mipmap/ic_launcher"
+    android:theme="@style/Theme.App">
 
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
